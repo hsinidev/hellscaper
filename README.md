@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Hellscaper
-### *High-Performance Interactive Web Experience & Canvas Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-HTML-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Hellscaper&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Hellscaper Header Banner" />
+
+  <h1>🚀 Hellscaper</h1>
+  <p><em>High-Performance Interactive Web Experience & Canvas Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-HTML-e34c26?style=for-the-badge" alt="Language: HTML" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge" alt="Framework: WebGL / HTML5 Canvas" /></a>
+    <a href="https://github.com/hsinidev/hellscaper"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Hellscaper** delivers a fast, responsive, and cross-platform browser experience built with **HTML** and hardware-accelerated canvas rendering.
@@ -25,6 +29,7 @@
 - **Local Storage State**: Automatic session persistence and state restoration.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `HTML`
@@ -32,134 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Hellscaper - Play Online for Free
-
-## Overview
-Play Hellscaper online for free. Unblocked and available on all devices. Experience the best Hellscaper gameplay now!
-
-### Game Details & Guide
-Comprehensive Guide to Hellscaper
-
-
-Hellscaper is a browser-based action-adventure game developed by Kongregate, released in 2010.
-
-
-
-Game Overview
-
-
-Hellscaper takes place on a mysterious island where players must navigate through procedurally generated levels, fighting monsters and collecting treasures to uncover the secrets of the island.
-
-
-
-How to Play
-
-
-
-    
-
-Use the mouse to move your character left or right across the screen.
-
-    
-
-Click on enemies to attack them with a sword.
-
-    
-
-Tap on platforms to move your character up, down, left, or right.
-
-
-
-
-
-Objective
-
-
-The game's objective is to survive as long as possible in the island by collecting treasures and avoiding enemies. As you progress through the levels, new challenges and obstacles will be introduced.
-
-
-
-Tips and Tricks for Success
-
-
-
-    
-
-Focus on upgrading your character's abilities, such as health and attack power.
-
-    
-
-Use items and treasures strategically to defeat enemies and overcome obstacles.
-
-    
-
-Explore the island thoroughly to find hidden treasures and secret paths.
-
-    
-
-Stay alert for boss battles and try to defeat them quickly.
-
-
-
-
-
-Why You Should Play It
-
-
-Hellscaper offers a unique blend of action, exploration, and strategy that sets it apart from other browser-based games. With its procedurally generated levels and endless possibilities, players are sure to find something new and exciting each time they play.
-
-
-
-User Reviews
-
-
-On Kongregate, Hellscaper has a 4/5-star rating based on over 10,000 user reviews.
-
-
-
-Players praise the game's addictive gameplay, colorful graphics, and challenging level design.
-
-
-
-System Requirements
-
-
-To play Hellscaper, you'll need a modern web browser with JavaScript enabled. Internet Explorer 7 or later is recommended.
-
-
-
-Minimum system requirements include a 2 GHz processor, 1 GB RAM, and a 256 MB graphics card.
-
-
-
-Conclusion
-
-
-If you're looking for a challenging and engaging browser-based game that will keep you coming back for more, Hellscaper is an excellent choice. With its unique gameplay mechanics and endless replay value, it's sure to provide hours of entertainment.
-
-
-
-\#Hellscaper #BrowserGame #ActionAdventure #StrategyGame #Kongregate
-
-## Technical Specifications
-- **Technology**: Unity WebGL, HTML5
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
